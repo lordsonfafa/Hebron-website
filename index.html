@@ -4,552 +4,618 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Hebron Naturopathic Health Centre | Natural Wellness in Kumasi</title>
-<meta name="description" content="Hebron Naturopathic Health Centre offers natural wellness consultations, herbal remedies, nutrition coaching and holistic therapies.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231F3A2E'/><path d='M32 12c-10 10-14 20-10 30 2 5 6 8 10 10 4-2 8-5 10-10 4-10 0-20-10-30z' fill='%23C9A961'/></svg>">
+<meta name="claude:search" content="A one-page website for a naturopathic health centre, with an illustrated full-screen hero, services, a filterable product shop, a how-it-works timeline and an enquiry form that opens WhatsApp or email. Deep emerald, gold and ivory with bold serif headlines and gentle motion. A wellness clinic or herbal shop landing page.">
+<meta name="description" content="Hebron Naturopathic Health Centre offers natural wellness consultations, herbal remedies, nutrition coaching and holistic therapies in Kumasi.">
+<meta name="theme-color" content="#0B2418">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%230B2418'/><path d='M32 10C18 22 13 35 19 46c3 6 8 9 13 11 5-2 10-5 13-11 6-11 1-24-13-36z' fill='%23E8B64C'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,500;1,9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --forest:#1F3A2E;      /* deep forest green – primary */
-    --forest-2:#2C4F3F;
-    --sage:#8FA98F;        /* soft sage – secondary */
-    --ivory:#F7F3EA;       /* warm ivory – background */
-    --cream:#EFE8D8;
-    --gold:#C9A961;        /* muted gold – accent */
-    --gold-2:#B08F45;
-    --ink:#1B1F1C;
-    --muted:#5E6B63;
-    --radius:18px;
-    --shadow:0 18px 40px -18px rgba(31,58,46,.35);
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--ivory);line-height:1.65;font-weight:400}
-  h1,h2,h3,.serif{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;line-height:1.15;color:var(--forest)}
-  a{color:inherit;text-decoration:none}
-  img,svg{display:block;max-width:100%}
-  .wrap{width:min(1160px,92%);margin-inline:auto}
-  .eyebrow{font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-2);font-weight:600}
-  .btn{display:inline-flex;align-items:center;gap:.55rem;padding:.95rem 1.6rem;border-radius:999px;font-weight:500;font-size:.95rem;transition:.25s;cursor:pointer;border:1px solid transparent}
-  .btn-gold{background:var(--gold);color:var(--forest)}
-  .btn-gold:hover{background:var(--gold-2);color:#fff}
-  .btn-ghost{border-color:rgba(247,243,234,.5);color:var(--ivory)}
-  .btn-ghost:hover{background:rgba(247,243,234,.1)}
-  .btn-dark{background:var(--forest);color:var(--ivory)}
-  .btn-dark:hover{background:var(--forest-2)}
-
-  /* Top bar + nav */
-  .topbar{background:var(--forest);color:var(--cream);font-size:.82rem}
-  .topbar .wrap{display:flex;justify-content:space-between;gap:1rem;padding:.55rem 0;flex-wrap:wrap}
-  .topbar span{opacity:.85}
-  header.nav{position:sticky;top:0;z-index:50;background:rgba(247,243,234,.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(31,58,46,.08)}
-  header.nav .wrap{display:flex;align-items:center;justify-content:space-between;padding:1rem 0}
-  .logo{display:flex;align-items:center;gap:.7rem}
-  .logo-mark{width:42px;height:42px;border-radius:12px;background:var(--forest);display:grid;place-items:center}
-  .logo-text{font-family:'Cormorant Garamond',serif;font-size:1.55rem;font-weight:700;color:var(--forest);line-height:1}
-  .logo-text small{display:block;font-family:'Inter',sans-serif;font-size:.62rem;letter-spacing:.25em;text-transform:uppercase;color:var(--gold-2);font-weight:600;margin-top:.25rem}
-  nav ul{display:flex;gap:2rem;list-style:none;align-items:center}
-  nav a{font-size:.93rem;color:var(--forest);font-weight:500;position:relative}
-  nav a:not(.btn)::after{content:"";position:absolute;left:0;bottom:-4px;width:0;height:1.5px;background:var(--gold);transition:.25s}
-  nav a:not(.btn):hover::after{width:100%}
-  .menu-btn{display:none;background:none;border:0;cursor:pointer}
-
-  /* Hero */
-  .hero{position:relative;background:linear-gradient(135deg,var(--forest) 0%,#16291F 100%);color:var(--ivory);overflow:hidden}
-  .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center;padding:6.5rem 0 7rem}
-  .hero h1{color:var(--ivory);font-size:clamp(2.6rem,5.4vw,4.4rem);margin:1rem 0 1.3rem}
-  .hero h1 em{color:var(--gold);font-style:italic}
-  .hero p.lead{font-size:1.08rem;color:rgba(247,243,234,.82);max-width:34rem;font-weight:300}
-  .hero .actions{display:flex;gap:1rem;margin-top:2.2rem;flex-wrap:wrap}
-  .hero-stats{display:flex;gap:2.5rem;margin-top:3rem;padding-top:2rem;border-top:1px solid rgba(201,169,97,.25)}
-  .hero-stats b{display:block;font-family:'Cormorant Garamond',serif;font-size:2.2rem;color:var(--gold);font-weight:600}
-  .hero-stats span{font-size:.82rem;color:rgba(247,243,234,.7)}
-  .hero-art{position:relative;aspect-ratio:1/1.05}
-  .hero-art .arch{position:absolute;inset:0;border-radius:240px 240px 24px 24px;background:linear-gradient(170deg,#3D6350,#1F3A2E);border:1px solid rgba(201,169,97,.35);overflow:hidden}
-  .hero-art .card{position:absolute;left:-8%;bottom:9%;background:var(--ivory);color:var(--forest);padding:1.1rem 1.3rem;border-radius:16px;box-shadow:var(--shadow);display:flex;gap:.9rem;align-items:center;max-width:260px}
-  .hero-art .card .dot{width:44px;height:44px;border-radius:50%;background:var(--cream);display:grid;place-items:center;flex:none}
-  .hero-art .card b{font-family:'Cormorant Garamond',serif;font-size:1.15rem;display:block}
-  .hero-art .card small{color:var(--muted);font-size:.78rem}
-
-  section{padding:6.5rem 0}
-  .section-head{max-width:640px;margin-bottom:3.5rem}
-  .section-head.center{text-align:center;margin-inline:auto}
-  .section-head h2{font-size:clamp(2.1rem,4vw,3.1rem);margin:.8rem 0 1rem}
-  .section-head p{color:var(--muted)}
-
-  /* About */
-  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:4.5rem;align-items:center}
-  .about-visual{position:relative;aspect-ratio:4/5;border-radius:var(--radius);background:var(--cream);overflow:hidden}
-  .about-visual .badge{position:absolute;right:1.4rem;top:1.4rem;background:var(--forest);color:var(--ivory);border-radius:50%;width:120px;height:120px;display:grid;place-items:center;text-align:center;font-family:'Cormorant Garamond',serif;font-size:1.05rem;line-height:1.1;border:2px solid var(--gold)}
-  .about-visual .badge b{display:block;font-size:2rem;color:var(--gold)}
-  .pillars{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;margin-top:2.2rem}
-  .pillar{display:flex;gap:.9rem}
-  .pillar .ic{width:46px;height:46px;border-radius:12px;background:var(--cream);display:grid;place-items:center;flex:none}
-  .pillar h4{font-family:'Cormorant Garamond',serif;font-size:1.25rem;color:var(--forest)}
-  .pillar p{font-size:.88rem;color:var(--muted)}
-
-  /* Services */
-  .services{background:var(--cream)}
-  .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
-  .svc{background:var(--ivory);border-radius:var(--radius);padding:2.2rem 2rem;transition:.3s;border:1px solid rgba(31,58,46,.06);position:relative;overflow:hidden}
-  .svc:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
-  .svc .ic{width:56px;height:56px;border-radius:50%;background:var(--forest);display:grid;place-items:center;margin-bottom:1.4rem}
-  .svc h3{font-size:1.55rem;margin-bottom:.6rem}
-  .svc p{color:var(--muted);font-size:.93rem}
-  .svc .price{margin-top:1.3rem;font-size:.85rem;color:var(--gold-2);font-weight:600;letter-spacing:.04em}
-
-  /* Products */
-  .tabs{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:2.4rem}
-  .tab{padding:.6rem 1.2rem;border-radius:999px;border:1px solid rgba(31,58,46,.18);background:transparent;font:inherit;font-size:.88rem;color:var(--forest);cursor:pointer;transition:.2s}
-  .tab.active,.tab:hover{background:var(--forest);color:var(--ivory);border-color:var(--forest)}
-  .prod-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem}
-  .prod{background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid rgba(31,58,46,.07);transition:.3s;display:flex;flex-direction:column}
-  .prod:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
-  .prod .thumb{aspect-ratio:1/1;display:grid;place-items:center;position:relative}
-  .prod .tag{position:absolute;left:.9rem;top:.9rem;background:var(--ivory);color:var(--forest);font-size:.7rem;padding:.25rem .7rem;border-radius:999px;font-weight:600;letter-spacing:.05em}
-  .prod .body{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;gap:.35rem;flex:1}
-  .prod h4{font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--forest)}
-  .prod p{font-size:.83rem;color:var(--muted);flex:1}
-  .prod .row{display:flex;justify-content:space-between;align-items:center;margin-top:.8rem}
-  .prod .amt{font-weight:600;color:var(--forest)}
-  .prod button{background:none;border:1px solid var(--gold);color:var(--gold-2);border-radius:999px;padding:.4rem .9rem;font:inherit;font-size:.8rem;cursor:pointer;transition:.2s}
-  .prod button:hover{background:var(--gold);color:var(--forest)}
-
-  /* Process */
-  .process{background:var(--forest);color:var(--ivory)}
-  .process h2{color:var(--ivory)}
-  .process .section-head p{color:rgba(247,243,234,.75)}
-  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;counter-reset:s}
-  .step{border-top:1px solid rgba(201,169,97,.4);padding-top:1.6rem}
-  .step::before{counter-increment:s;content:"0" counter(s);font-family:'Cormorant Garamond',serif;font-size:2.6rem;color:var(--gold);display:block;margin-bottom:.4rem}
-  .step h4{font-family:'Cormorant Garamond',serif;font-size:1.4rem;margin-bottom:.4rem}
-  .step p{font-size:.9rem;color:rgba(247,243,234,.72)}
-
-  /* Testimonials */
-  .tgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
-  .tcard{background:#fff;border-radius:var(--radius);padding:2rem;border:1px solid rgba(31,58,46,.07)}
-  .tcard .q{font-family:'Cormorant Garamond',serif;font-size:1.25rem;font-style:italic;color:var(--forest);line-height:1.45}
-  .tcard .who{margin-top:1.4rem;display:flex;gap:.8rem;align-items:center}
-  .tcard .av{width:42px;height:42px;border-radius:50%;background:var(--sage);color:#fff;display:grid;place-items:center;font-weight:600}
-  .tcard .who b{display:block;font-size:.9rem}
-  .tcard .who small{color:var(--muted);font-size:.78rem}
-  .sample-note{text-align:center;margin-top:1.6rem;font-size:.78rem;color:var(--muted)}
-
-  /* Enquiry + contact */
-  .contact{background:var(--cream)}
-  .contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:3rem}
-  .info-card{background:var(--forest);color:var(--ivory);border-radius:var(--radius);padding:2.6rem}
-  .info-card h3{color:var(--ivory);font-size:2rem;margin-bottom:1rem}
-  .info-card p{color:rgba(247,243,234,.75);font-size:.93rem}
-  .info-list{list-style:none;margin:2rem 0;display:grid;gap:1.3rem}
-  .info-list li{display:flex;gap:1rem;align-items:flex-start}
-  .info-list .ic{width:40px;height:40px;border-radius:10px;background:rgba(201,169,97,.15);display:grid;place-items:center;flex:none}
-  .info-list small{display:block;color:var(--gold);font-size:.72rem;letter-spacing:.15em;text-transform:uppercase}
-  .hours{border-top:1px solid rgba(201,169,97,.3);padding-top:1.4rem;font-size:.88rem;display:grid;gap:.4rem}
-  .hours div{display:flex;justify-content:space-between}
-  form.enquiry{background:var(--ivory);border-radius:var(--radius);padding:2.6rem;box-shadow:var(--shadow)}
-  form.enquiry h3{font-size:2rem;margin-bottom:.4rem}
-  form.enquiry > p{color:var(--muted);font-size:.9rem;margin-bottom:1.8rem}
-  .fgrid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
-  .field{display:flex;flex-direction:column;gap:.4rem}
-  .field.full{grid-column:1/-1}
-  label{font-size:.8rem;font-weight:500;color:var(--forest)}
-  input,select,textarea{font:inherit;font-size:.93rem;padding:.85rem 1rem;border-radius:12px;border:1px solid rgba(31,58,46,.18);background:#fff;color:var(--ink);transition:.2s}
-  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(201,169,97,.2)}
-  textarea{min-height:120px;resize:vertical}
-  .form-actions{display:flex;gap:.8rem;margin-top:1.4rem;flex-wrap:wrap}
-  .form-note{font-size:.78rem;color:var(--muted);margin-top:1rem}
-  .map{margin-top:3rem;border-radius:var(--radius);overflow:hidden;height:340px;border:0;width:100%;filter:grayscale(.3) sepia(.15)}
-
-  /* Footer */
-  footer{background:#14251C;color:rgba(247,243,234,.7);padding:4.5rem 0 2rem;font-size:.9rem}
-  .fcols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2.5rem}
-  footer h5{color:var(--gold);font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;margin-bottom:1.1rem}
-  footer ul{list-style:none;display:grid;gap:.55rem}
-  footer a:hover{color:var(--gold)}
-  footer .logo-text{color:var(--ivory)}
-  .disclaimer{margin-top:3rem;padding-top:1.6rem;border-top:1px solid rgba(247,243,234,.1);font-size:.78rem;line-height:1.6;display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap}
-  .disclaimer p{max-width:720px}
-
-  /* WhatsApp float */
-  .wa{position:fixed;right:22px;bottom:22px;width:60px;height:60px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 10px 25px -6px rgba(0,0,0,.35);z-index:60;transition:.25s}
-  .wa:hover{transform:scale(1.08)}
-
-  .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
-  .reveal.in{opacity:1;transform:none}
-
-  @media (max-width:980px){
-    .hero .wrap,.about-grid,.contact-grid{grid-template-columns:1fr}
-    .hero-art{width:100%;max-width:420px;margin:0 auto}
-    .svc-grid,.tgrid{grid-template-columns:1fr 1fr}
-    .prod-grid{grid-template-columns:1fr 1fr}
-    .steps{grid-template-columns:1fr 1fr}
-    .fcols{grid-template-columns:1fr 1fr}
-  }
-  @media (max-width:760px){
-    nav ul{position:absolute;top:100%;left:0;right:0;background:var(--ivory);flex-direction:column;gap:1.2rem;padding:1.6rem 0 2rem;border-bottom:1px solid rgba(31,58,46,.1);display:none}
-    nav ul.open{display:flex}
-    .menu-btn{display:block}
-    .topbar .hide-sm{display:none}
-    section{padding:4.5rem 0}
-    .hero .wrap{padding:4rem 0 5rem}
-    .hero-stats{gap:1.5rem}
-    .svc-grid,.tgrid,.steps,.fgrid,.pillars{grid-template-columns:1fr}
-    .prod-grid{grid-template-columns:1fr 1fr;gap:1rem}
-    .fcols{grid-template-columns:1fr}
-    .hero-art{width:100%;max-width:340px}
-    .hero-art .card{left:-4%;max-width:230px;padding:.9rem 1rem}
-    .hero-stats{gap:1.2rem 1.8rem;flex-wrap:wrap}
-    .hero-stats b{font-size:1.8rem}
-    .hero .actions .btn{flex:1 1 auto;justify-content:center}
-    form.enquiry,.info-card{padding:1.8rem}
-  }
-  @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+:root{
+  --night:#0B2418;      /* deepest green */
+  --forest:#123826;     /* primary */
+  --emerald:#1F7A52;    /* vivid green */
+  --leaf:#8CCB6E;       /* fresh leaf */
+  --gold:#E8B64C;       /* rich gold */
+  --gold-2:#C98F22;
+  --clay:#E07A4F;       /* warm pop accent */
+  --ivory:#FBF7EE;
+  --sand:#F3EADB;
+  --ink:#142019;
+  --muted:#5B6A61;
+  --r:24px;
+  --shadow:0 30px 60px -25px rgba(11,36,24,.45);
+}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px;overflow-x:clip}
+body{font:16px/1.65 'Plus Jakarta Sans',system-ui,sans-serif;color:var(--ink);background:var(--ivory);overflow-x:clip}
+h1,h2,h3,h4{font-family:'Fraunces',Georgia,serif;line-height:1.05;color:var(--forest);font-weight:700;letter-spacing:-.01em}
+a{color:inherit;text-decoration:none}
+svg{display:block}
+.wrap{width:min(1240px,92%);margin-inline:auto}
+.kicker{display:inline-flex;align-items:center;gap:.55rem;font-size:.85rem;font-weight:600;color:var(--emerald);background:rgba(31,122,82,.1);padding:.4rem .9rem;border-radius:999px}
+.kicker::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+.gold-text{background:linear-gradient(100deg,#F7D58A,var(--gold) 45%,var(--clay));-webkit-background-clip:text;background-clip:text;color:transparent;font-style:italic}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;padding:1rem 1.7rem;border-radius:999px;font:600 .98rem 'Plus Jakarta Sans',sans-serif;transition:.3s;cursor:pointer;border:2px solid transparent;min-height:48px}
+.btn-gold{background:linear-gradient(135deg,#F2C766,var(--gold-2));color:var(--night);box-shadow:0 12px 30px -10px rgba(232,182,76,.7)}
+.btn-gold:hover{transform:translateY(-3px);box-shadow:0 18px 36px -10px rgba(232,182,76,.85)}
+.btn-line{border-color:rgba(251,247,238,.35);color:var(--ivory)}
+.btn-line:hover{background:rgba(251,247,238,.1);border-color:var(--ivory)}
+.btn-dark{background:var(--forest);color:var(--ivory)}
+.btn-dark:hover{background:var(--emerald);transform:translateY(-2px)}
+section{padding:7rem 0;position:relative}
+.head{max-width:680px;margin-bottom:3.5rem}
+.head.c{text-align:center;margin-inline:auto}
+.head h2{font-size:clamp(2.3rem,4.8vw,3.8rem);margin:1rem 0}
+.head p{color:var(--muted);font-size:1.07rem}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
 <body>
 
-<!-- ======== EDIT YOUR DETAILS HERE (search for "CONFIG") ======== -->
-
-<div class="topbar">
-  <div class="wrap">
-    <span>📍 12 Wellness Avenue, Adum, Kumasi</span>
-    <span class="hide-sm">Mon – Sat · 8:00am – 6:00pm</span>
-    <span>📞 +233 24 000 0000</span>
-  </div>
-</div>
-
-<header class="nav">
+<!-- ============ NAV ============ -->
+<style>
+header{position:fixed;inset:0 0 auto;z-index:50;transition:.35s}
+header .wrap{display:flex;align-items:center;justify-content:space-between;padding:1.1rem 0}
+header.solid{background:rgba(11,36,24,.88);backdrop-filter:blur(14px);box-shadow:0 10px 30px -15px rgba(0,0,0,.5)}
+.logo{display:flex;align-items:center;gap:.75rem;color:var(--ivory)}
+.logo-mark{width:46px;height:46px;border-radius:14px;background:linear-gradient(140deg,var(--gold),var(--clay));display:grid;place-items:center;box-shadow:0 8px 20px -8px rgba(232,182,76,.8)}
+.logo b{font-family:'Fraunces',serif;font-size:1.6rem;line-height:1;display:block}
+.logo small{font-size:.66rem;letter-spacing:.14em;color:var(--gold);font-weight:600}
+nav ul{display:flex;gap:2.2rem;list-style:none;align-items:center}
+nav a{color:rgba(251,247,238,.85);font-weight:500;font-size:.95rem;transition:.2s}
+nav a:hover{color:var(--gold)}
+.menu{display:none;background:none;border:0;cursor:pointer;width:44px;height:44px}
+@media(max-width:860px){
+  nav ul{position:absolute;top:100%;left:4%;right:4%;flex-direction:column;background:var(--night);border-radius:20px;padding:1.6rem;gap:1.2rem;display:none;box-shadow:var(--shadow)}
+  nav ul.open{display:flex}.menu{display:grid;place-items:center}
+}
+</style>
+<header id="hdr">
   <div class="wrap">
     <a href="#home" class="logo" aria-label="Hebron home">
-      <div class="logo-mark">
-        <svg width="24" height="24" viewBox="0 0 64 64"><path d="M32 6C18 20 12 34 18 46c3 6 8 10 14 12 6-2 11-6 14-12 6-12 0-26-14-40z" fill="#C9A961"/><path d="M32 18v38" stroke="#1F3A2E" stroke-width="3" stroke-linecap="round"/><path d="M32 32l-8-6M32 42l9-7" stroke="#1F3A2E" stroke-width="2.5" stroke-linecap="round"/></svg>
-      </div>
-      <div class="logo-text">Hebron<small>Naturopathic Health Centre</small></div>
+      <span class="logo-mark"><svg width="24" height="24" viewBox="0 0 64 64"><path d="M32 6C18 20 12 34 18 46c3 6 8 10 14 12 6-2 11-6 14-12 6-12 0-26-14-40z" fill="#0B2418"/><path d="M32 20v36M32 34l-8-6M32 44l9-7" stroke="#E8B64C" stroke-width="3" stroke-linecap="round"/></svg></span>
+      <span><b>Hebron</b><small>NATUROPATHIC HEALTH CENTRE</small></span>
     </a>
     <nav>
-      <button class="menu-btn" aria-label="Open menu" onclick="document.getElementById('menu').classList.toggle('open')">
-        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1F3A2E" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-      </button>
+      <button class="menu" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FBF7EE" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
       <ul id="menu">
         <li><a href="#about">About</a></li>
         <li><a href="#services">Services</a></li>
-        <li><a href="#products">Products</a></li>
-        <li><a href="#process">How it works</a></li>
-        <li><a href="#contact" class="btn btn-dark">Book a visit</a></li>
+        <li><a href="#shop">Shop</a></li>
+        <li><a href="#journey">Your journey</a></li>
+        <li><a href="#contact" class="btn btn-gold" style="padding:.7rem 1.3rem;min-height:44px">Book a visit</a></li>
       </ul>
     </nav>
   </div>
 </header>
 
-<main>
-<!-- HERO -->
-<section class="hero" id="home" style="padding:0">
+<!-- ============ HERO ============ -->
+<style>
+.hero{min-height:100vh;background:radial-gradient(900px 600px at 85% 30%,rgba(31,122,82,.55),transparent 60%),radial-gradient(700px 500px at 10% 90%,rgba(232,182,76,.18),transparent 60%),linear-gradient(160deg,#0E2C1E,var(--night) 70%);color:var(--ivory);display:flex;align-items:center;overflow:hidden;padding:8rem 0 5rem}
+.hero::after{content:"";position:absolute;inset:0;opacity:.07;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;position:relative;z-index:2}
+.hero .kicker{color:var(--leaf);background:rgba(140,203,110,.12)}
+.hero h1{color:var(--ivory);font-size:clamp(2.9rem,5.4vw,5rem);font-weight:800;margin:1.4rem 0 1.5rem;letter-spacing:-.025em}
+.hero p.lead{font-size:1.15rem;color:rgba(251,247,238,.78);max-width:33rem}
+.hero .acts{display:flex;gap:1rem;margin-top:2.4rem;flex-wrap:wrap}
+.trust{display:flex;align-items:center;gap:1rem;margin-top:3rem}
+.faces{display:flex}
+.faces span{width:44px;height:44px;border-radius:50%;border:3px solid var(--night);margin-left:-12px;display:grid;place-items:center;font-weight:700;font-size:.85rem;color:var(--night)}
+.faces span:first-child{margin-left:0}
+.trust p{font-size:.9rem;color:rgba(251,247,238,.7);line-height:1.4}
+.trust b{color:var(--ivory);font-size:1.05rem}
+.art{position:relative;aspect-ratio:1/1;width:100%;max-width:580px;justify-self:end}
+.art .sun{position:absolute;inset:6%;border-radius:50%;background:radial-gradient(circle at 35% 30%,#F7D58A,var(--gold) 40%,var(--clay) 100%);box-shadow:0 0 120px 10px rgba(232,182,76,.35)}
+.art .ring{position:absolute;inset:0;border-radius:50%;border:1px dashed rgba(232,182,76,.45);animation:spin 60s linear infinite}
+.art svg.plants{position:absolute;inset:0;width:100%;height:100%}
+.chip{position:absolute;background:rgba(251,247,238,.96);color:var(--forest);border-radius:18px;padding:.85rem 1.1rem;display:flex;gap:.75rem;align-items:center;box-shadow:var(--shadow);animation:float 6s ease-in-out infinite;font-size:.85rem;line-height:1.3}
+.chip b{display:block;font-family:'Fraunces',serif;font-size:1.05rem}
+.chip i{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;flex:none}
+.chip.c1{left:-4%;top:18%}
+.chip.c2{right:-2%;bottom:16%;animation-delay:-3s}
+.leafy{position:absolute;opacity:.6;animation:drift 14s ease-in-out infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes float{50%{transform:translateY(-14px)}}
+@keyframes drift{0%,100%{transform:translate(0,0) rotate(0)}50%{transform:translate(30px,-40px) rotate(40deg)}}
+@media(max-width:960px){.hero .wrap{grid-template-columns:1fr}.art{justify-self:center;max-width:440px}.hero{padding-top:7rem}}
+@media(max-width:560px){.chip{padding:.6rem .8rem;font-size:.75rem}.chip i{width:32px;height:32px}.chip.c1{left:0;top:4%}.chip.c2{right:0;bottom:4%}.hero .acts .btn{flex:1 1 100%}}
+</style>
+<section class="hero" id="home">
+  <svg class="leafy" style="left:6%;top:22%" width="40" height="40" viewBox="0 0 40 40"><path d="M20 2C8 12 6 26 20 38 34 26 32 12 20 2z" fill="#8CCB6E"/></svg>
+  <svg class="leafy" style="left:46%;bottom:12%;animation-delay:-5s" width="28" height="28" viewBox="0 0 40 40"><path d="M20 2C8 12 6 26 20 38 34 26 32 12 20 2z" fill="#E8B64C"/></svg>
   <div class="wrap">
     <div class="reveal">
-      <span class="eyebrow" style="color:var(--gold)">Holistic · Natural · Personal</span>
-      <h1>Rooted in nature,<br><em>restored</em> in balance.</h1>
-      <p class="lead">At Hebron, we take time to understand your whole wellbeing: body, diet and lifestyle. Then we build a natural wellness plan around you, with herbal remedies, nutrition guidance and gentle therapies.</p>
-      <div class="actions">
-        <a href="#contact" class="btn btn-gold">Book a consultation
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
-        <a href="#services" class="btn btn-ghost">Explore services</a>
+      <span class="kicker">Natural healing, personal care</span>
+      <h1>Rooted in nature.<br><span class="gold-text">Restored</span> in balance.</h1>
+      <p class="lead">Herbal remedies, nutrition coaching and gentle therapies, brought together in one personal wellness plan made around you.</p>
+      <div class="acts">
+        <a href="#contact" class="btn btn-gold">Book a consultation <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+        <a href="#shop" class="btn btn-line">Shop natural products</a>
       </div>
-      <div class="hero-stats">
-        <div><b>10+</b><span>Years of care</span></div>
-        <div><b>5,000+</b><span>Clients served</span></div>
-        <div><b>60+</b><span>Natural products</span></div>
+      <div class="trust">
+        <div class="faces"><span style="background:#F2C766">A</span><span style="background:#8CCB6E">K</span><span style="background:#E07A4F">E</span><span style="background:#F3EADB">+</span></div>
+        <p><b>5,000+ clients</b><br>welcomed since we opened</p>
       </div>
     </div>
-    <div class="hero-art reveal">
-      <div class="arch">
-        <!-- botanical illustration -->
-        <svg viewBox="0 0 400 420" width="100%" height="100%" preserveAspectRatio="xMidYMax slice">
-          <defs>
-            <linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C9A961" stop-opacity=".95"/><stop offset="1" stop-color="#8FA98F" stop-opacity=".9"/></linearGradient>
-          </defs>
-          <circle cx="200" cy="150" r="70" fill="#C9A961" opacity=".18"/>
-          <path d="M200 420V160" stroke="#C9A961" stroke-width="3"/>
-          <g fill="url(#lg)">
-            <path d="M200 170c-40-10-80 5-100 40 40 12 80 0 100-40z"/>
-            <path d="M200 170c40-10 80 5 100 40-40 12-80 0-100-40z"/>
-            <path d="M200 240c-50-12-95 10-115 52 48 12 95-5 115-52z" opacity=".9"/>
-            <path d="M200 240c50-12 95 10 115 52-48 12-95-5-115-52z" opacity=".9"/>
-            <path d="M200 310c-45-8-85 12-100 48 42 8 85-8 100-48z" opacity=".75"/>
-            <path d="M200 310c45-8 85 12 100 48-42 8-85-8-100-48z" opacity=".75"/>
-            <path d="M200 160c-14-30-10-60 0-80 10 20 14 50 0 80z"/>
-          </g>
-          <path d="M60 420c30-40 80-55 140-55s110 15 140 55z" fill="#16291F" opacity=".7"/>
-        </svg>
-      </div>
-      <div class="card">
-        <div class="dot"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1F3A2E" stroke-width="2"><path d="M12 21s-7-4.5-7-11a4 4 0 017-2.6A4 4 0 0119 10c0 6.5-7 11-7 11z"/></svg></div>
-        <div><b>Whole-person care</b><small>Plans built around you, not a label</small></div>
-      </div>
+    <div class="art reveal">
+      <div class="sun"></div><div class="ring"></div>
+      <svg class="plants" viewBox="0 0 500 500" aria-hidden="true">
+        <defs>
+          <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2E9E68"/><stop offset="1" stop-color="#0F4A31"/></linearGradient>
+          <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9FD87F"/><stop offset="1" stop-color="#3C8A55"/></linearGradient>
+          <linearGradient id="pot" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14402B"/><stop offset="1" stop-color="#0B2418"/></linearGradient>
+        </defs>
+        <!-- big monstera-like leaves -->
+        <path d="M250 330C150 320 70 250 60 150c80-10 170 40 190 180z" fill="url(#g1)"/>
+        <path d="M250 330C150 320 70 250 60 150" stroke="#0B2418" stroke-width="3" fill="none" opacity=".4"/>
+        <path d="M250 330c100-10 180-80 190-180-80-10-170 40-190 180z" fill="url(#g1)"/>
+        <path d="M250 330c100-10 180-80 190-180" stroke="#0B2418" stroke-width="3" fill="none" opacity=".4"/>
+        <path d="M250 320C200 250 200 140 250 60c50 80 50 190 0 260z" fill="url(#g2)"/>
+        <path d="M250 320V70" stroke="#0F4A31" stroke-width="3"/>
+        <path d="M250 340c-60-10-110 0-140 50 60 15 110 0 140-50z" fill="url(#g2)" opacity=".95"/>
+        <path d="M250 340c60-10 110 0 140 50-60 15-110 0-140-50z" fill="url(#g2)" opacity=".95"/>
+        <!-- herbs sprigs -->
+        <g fill="#C7E8A8"><circle cx="120" cy="120" r="8"/><circle cx="135" cy="102" r="6"/><circle cx="380" cy="115" r="8"/><circle cx="366" cy="98" r="6"/></g>
+        <!-- bowl -->
+        <path d="M140 380h220c0 55-50 90-110 90s-110-35-110-90z" fill="url(#pot)"/>
+        <rect x="128" y="368" width="244" height="22" rx="11" fill="#1F7A52"/>
+        <path d="M175 420c40 14 110 14 150 0" stroke="#E8B64C" stroke-width="3" fill="none" stroke-linecap="round"/>
+      </svg>
+      <div class="chip c1"><i style="background:#E7F4DF"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1F7A52" stroke-width="2.2"><path d="M12 22c5-3 8-7 8-12a8 8 0 00-16 0c0 5 3 9 8 12z"/><path d="M12 7v10"/></svg></i><span><b>Locally sourced</b>Ghanaian herbs</span></div>
+      <div class="chip c2"><i style="background:#FBEBD0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C98F22" stroke-width="2.2"><path d="M12 21s-7-4.5-7-11a4 4 0 017-2.6A4 4 0 0119 10c0 6.5-7 11-7 11z"/></svg></i><span><b>Whole-person care</b>Plans made for you</span></div>
     </div>
   </div>
 </section>
 
-<!-- ABOUT -->
-<section id="about">
-  <div class="wrap about-grid">
-    <div class="about-visual reveal">
-      <svg viewBox="0 0 400 500" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
-        <rect width="400" height="500" fill="#EFE8D8"/>
-        <circle cx="200" cy="230" r="150" fill="#8FA98F" opacity=".25"/>
-        <!-- mortar & pestle with herbs -->
-        <path d="M110 300h180c0 60-40 100-90 100s-90-40-90-100z" fill="#1F3A2E"/>
-        <rect x="100" y="290" width="200" height="16" rx="8" fill="#2C4F3F"/>
-        <path d="M230 300l70-140" stroke="#C9A961" stroke-width="14" stroke-linecap="round"/>
-        <g fill="#5E8A6C">
-          <path d="M150 290c-10-40 5-70 30-85-5 35-12 60-30 85z"/>
-          <path d="M175 290c5-35 30-55 55-58-15 28-30 45-55 58z"/>
-          <path d="M140 290c-30-20-40-45-35-70 22 18 32 40 35 70z"/>
-        </g>
-        <circle cx="200" cy="276" r="6" fill="#C9A961"/><circle cx="182" cy="282" r="4" fill="#C9A961"/><circle cx="215" cy="284" r="5" fill="#B08F45"/>
-        <rect x="60" y="410" width="280" height="10" rx="5" fill="#1F3A2E" opacity=".15"/>
-      </svg>
-      <div class="badge"><div><b>10+</b>years of<br>natural care</div></div>
+<!-- ============ MARQUEE ============ -->
+<style>
+.mwrap{overflow:hidden;margin-top:-2.6rem;padding:1.4rem 0;position:relative;z-index:5}
+.marq{background:var(--gold);color:var(--night);overflow:hidden;padding:1.1rem 0;transform:rotate(-1.2deg);margin-left:-5%;width:110%;box-shadow:0 10px 30px -15px rgba(0,0,0,.4)}
+.marq div{display:flex;gap:3rem;width:max-content;animation:mq 30s linear infinite;font:700 1.35rem 'Fraunces',serif;white-space:nowrap}
+.marq span{display:flex;align-items:center;gap:3rem}
+.marq span::after{content:"✦";font-size:1rem;color:var(--forest)}
+@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<div class="mwrap" aria-hidden="true"><div class="marq"><div id="mq"></div></div></div>
+
+<!-- ============ ABOUT ============ -->
+<style>
+.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+.collage{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:220px 220px;gap:1rem;position:relative}
+.tile{border-radius:var(--r);overflow:hidden;display:grid;place-items:center;position:relative}
+.tile.big{grid-row:span 2}
+.tile .lbl{position:absolute;white-space:nowrap;left:1rem;bottom:1rem;background:rgba(251,247,238,.95);padding:.35rem .8rem;border-radius:999px;font-size:.78rem;font-weight:600;color:var(--forest)}
+.seal{position:absolute;right:-14px;top:-28px;width:130px;height:130px;border-radius:50%;background:var(--night);color:var(--ivory);display:grid;place-items:center;text-align:center;border:5px solid var(--ivory);box-shadow:var(--shadow);font-size:.8rem;line-height:1.2}
+.seal b{display:block;font:800 2.3rem/1 'Fraunces',serif;color:var(--gold)}
+.ticks{list-style:none;display:grid;gap:.9rem;margin:2rem 0 2.4rem}
+.ticks li{display:flex;gap:.8rem;align-items:flex-start}
+.ticks li::before{content:"";flex:none;width:26px;height:26px;border-radius:50%;background:var(--emerald) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3'%3E%3Cpath d='M6 12l4 4 8-8'/%3E%3C/svg%3E") center/15px no-repeat;margin-top:.1rem}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.stat{background:var(--sand);border-radius:20px;padding:1.3rem}
+.stat b{font:800 2.4rem/1 'Fraunces',serif;color:var(--emerald);display:block}
+.stat span{font-size:.85rem;color:var(--muted)}
+@media(max-width:960px){.about .wrap{grid-template-columns:1fr;gap:3rem}}
+@media(max-width:560px){.collage{grid-template-rows:170px 170px}.stats{grid-template-columns:1fr 1fr 1fr}.stat{padding:1rem}.stat b{font-size:1.8rem}}
+</style>
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="collage reveal">
+      <div class="tile big" style="background:linear-gradient(160deg,#1F7A52,#0B2418)">
+        <svg viewBox="0 0 200 400" width="80%"><path d="M100 380V120" stroke="#E8B64C" stroke-width="4"/><g fill="#8CCB6E"><path d="M100 150c-40-5-70 15-80 50 40 5 70-15 80-50z"/><path d="M100 150c40-5 70 15 80 50-40 5-70-15-80-50z"/><path d="M100 230c-45-5-75 20-85 55 45 5 75-20 85-55z" opacity=".85"/><path d="M100 230c45-5 75 20 85 55-45 5-75-20-85-55z" opacity=".85"/><path d="M100 300c-40-3-65 15-75 45 40 3 65-15 75-45z" opacity=".7"/><path d="M100 300c40-3 65 15 75 45-40 3-65-15-75-45z" opacity=".7"/><path d="M100 130c-12-30-8-60 0-90 8 30 12 60 0 90z"/></g></svg>
+        <span class="lbl">Herbal medicine</span>
+      </div>
+      <div class="tile" style="background:linear-gradient(140deg,#FBEBD0,#F2C766)">
+        <svg viewBox="0 0 200 160" width="70%"><ellipse cx="100" cy="120" rx="70" ry="14" fill="#C98F22" opacity=".3"/><path d="M45 70h110c0 40-25 55-55 55s-55-15-55-55z" fill="#FBF7EE"/><path d="M50 70h100" stroke="#C98F22" stroke-width="5" stroke-linecap="round"/><path d="M80 55c0-15 10-15 10-30M100 55c0-15 10-15 10-30M120 55c0-15 10-15 10-30" stroke="#E07A4F" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"/><path d="M100 95c-8 8-10 16-6 22 2 2 4 4 6 4s4-2 6-4c4-6 2-14-6-22z" fill="#1F7A52"/></svg>
+        <span class="lbl">Herbal teas</span>
+      </div>
+      <div class="tile" style="background:linear-gradient(140deg,#FCE3D6,#E07A4F)">
+        <svg viewBox="0 0 200 160" width="70%"><circle cx="70" cy="85" r="28" fill="#FBF7EE"/><circle cx="125" cy="70" r="22" fill="#8CCB6E"/><circle cx="135" cy="112" r="18" fill="#E8B64C"/><path d="M70 57c0-10 6-16 14-18" stroke="#1F7A52" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M84 39c10-2 16 4 16 4-6 6-14 6-16-4z" fill="#1F7A52"/></svg>
+        <span class="lbl">Nutrition</span>
+      </div>
+      <div class="seal"><div><b>10+</b>years of<br>natural care</div></div>
     </div>
     <div class="reveal">
-      <span class="eyebrow">About Hebron</span>
-      <h2 style="font-size:clamp(2.1rem,4vw,3.1rem);margin:.8rem 0 1.2rem">Natural wellness, grounded in care and respect.</h2>
-      <p style="color:var(--muted)">Hebron Naturopathic Health Centre was founded on a simple belief: the body does better when it is well nourished, well rested and cared for as a whole. Our practitioners combine traditional herbal knowledge with modern nutrition science to support your everyday wellbeing.</p>
-      <p style="color:var(--muted);margin-top:1rem">We work alongside your doctor, never instead of them. If something needs medical attention, we will tell you and refer you.</p>
-      <div class="pillars">
-        <div class="pillar"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1F3A2E" stroke-width="2"><path d="M12 22c5-3 8-7 8-12a8 8 0 00-16 0c0 5 3 9 8 12z"/><path d="M12 6v10"/></svg></div><div><h4>Natural first</h4><p>Herbal, plant-based and food-first approaches.</p></div></div>
-        <div class="pillar"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1F3A2E" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg></div><div><h4>Personal plans</h4><p>Every plan built around your history and goals.</p></div></div>
-        <div class="pillar"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1F3A2E" stroke-width="2"><path d="M9 12l2 2 4-4"/><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/></svg></div><div><h4>Quality assured</h4><p>Products sourced from trusted, registered suppliers.</p></div></div>
-        <div class="pillar"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1F3A2E" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg></div><div><h4>Ongoing support</h4><p>Follow-ups by phone or WhatsApp between visits.</p></div></div>
+      <span class="kicker">About Hebron</span>
+      <h2 style="font-size:clamp(2.3rem,4.6vw,3.6rem);margin:1rem 0 1.2rem">Care that starts with <span class="gold-text">listening</span>.</h2>
+      <p style="color:var(--muted);font-size:1.07rem">Hebron was founded on a simple belief: the body does better when it is well nourished, well rested and cared for as a whole. We bring together traditional herbal knowledge and modern nutrition to support your everyday wellbeing.</p>
+      <ul class="ticks">
+        <li>Unhurried one-on-one consultations</li>
+        <li>Products from trusted, registered suppliers</li>
+        <li>We work alongside your doctor, never instead of them</li>
+      </ul>
+      <div class="stats">
+        <div class="stat"><b data-n="10">10+</b><span>Years of care</span></div>
+        <div class="stat"><b data-n="5000">5,000+</b><span>Clients served</span></div>
+        <div class="stat"><b data-n="60">60+</b><span>Natural products</span></div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- SERVICES -->
+<!-- ============ SERVICES ============ -->
+<style>
+.services{background:var(--night);color:var(--ivory);overflow:hidden}
+.services::before{content:"";position:absolute;width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,rgba(31,122,82,.5),transparent 65%);right:-200px;top:-200px}
+.services .head h2{color:var(--ivory)}
+.services .head p{color:rgba(251,247,238,.7)}
+.services .kicker{color:var(--gold);background:rgba(232,182,76,.12)}
+.bento{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem;position:relative}
+.svc{border-radius:var(--r);padding:2rem;transition:.35s;position:relative;overflow:hidden;color:var(--ink);display:flex;flex-direction:column;min-height:260px}
+.svc:hover{transform:translateY(-8px) rotate(-.4deg)}
+.svc .ic{width:58px;height:58px;border-radius:18px;display:grid;place-items:center;margin-bottom:auto;background:rgba(255,255,255,.6)}
+.svc h3{font-size:1.65rem;margin:1.6rem 0 .5rem}
+.svc p{font-size:.93rem;opacity:.85}
+.svc .pr{margin-top:1.1rem;display:inline-flex;align-self:flex-start;font-weight:700;font-size:.85rem;padding:.35rem .85rem;border-radius:999px;background:rgba(0,0,0,.08)}
+.svc:last-child{grid-column:span 2}
+.svc.feat{grid-row:span 3;background:linear-gradient(165deg,#E8B64C,#E07A4F);}
+.svc.feat h3{font-size:2.4rem}
+.svc.feat .ill{margin:1.5rem auto 0;width:75%}
+@media(max-width:960px){.bento{grid-template-columns:1fr 1fr}.svc.feat{grid-row:auto;grid-column:1/-1}}
+@media(max-width:600px){.bento{grid-template-columns:1fr}.svc:last-child{grid-column:auto}}
+</style>
 <section class="services" id="services">
   <div class="wrap">
-    <div class="section-head center reveal">
-      <span class="eyebrow">Our services</span>
-      <h2>Care that treats you as a whole person</h2>
-      <p>From your first consultation to ongoing wellness coaching, every service starts with listening.</p>
+    <div class="head reveal">
+      <span class="kicker">What we offer</span>
+      <h2>Six ways we help you <span class="gold-text">feel well</span></h2>
+      <p>Every service starts with a conversation about you: your history, your habits and what you want to change.</p>
     </div>
-    <div class="svc-grid">
-      <div class="svc reveal"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C9A961" stroke-width="2"><path d="M8 3v4a4 4 0 008 0V3"/><path d="M12 11v4a4 4 0 004 4h1"/><circle cx="19" cy="19" r="2"/></svg></div><h3>Naturopathic Consultation</h3><p>A full review of your health history, diet, sleep and lifestyle, followed by a personal natural wellness plan.</p><div class="price">FROM GH₵ 150</div></div>
-      <div class="svc reveal"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C9A961" stroke-width="2"><path d="M12 22c5-3 8-7 8-12a8 8 0 00-16 0c0 5 3 9 8 12z"/></svg></div><h3>Herbal Medicine</h3><p>Carefully prepared herbal formulas and teas, matched to your plan and explained clearly before you take them.</p><div class="price">FROM GH₵ 80</div></div>
-      <div class="svc reveal"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C9A961" stroke-width="2"><path d="M12 2a5 5 0 015 5c0 4-5 6-5 13 0-7-5-9-5-13a5 5 0 015-5z"/></svg></div><h3>Nutrition &amp; Diet Coaching</h3><p>Practical meal plans built on local Ghanaian foods to support energy, digestion and healthy weight.</p><div class="price">FROM GH₵ 120</div></div>
-      <div class="svc reveal"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C9A961" stroke-width="2"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></div><h3>Wellness Screening</h3><p>Blood pressure, blood sugar, BMI and body composition checks to track your progress over time.</p><div class="price">FROM GH₵ 50</div></div>
-      <div class="svc reveal"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C9A961" stroke-width="2"><path d="M7 11V7a5 5 0 0110 0v4"/><rect x="4" y="11" width="16" height="10" rx="2"/></svg></div><h3>Detox &amp; Cleanse Programs</h3><p>Gentle, supervised 7, 14 and 21-day programs with diet, hydration and herbal support.</p><div class="price">FROM GH₵ 350</div></div>
-      <div class="svc reveal"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C9A961" stroke-width="2"><path d="M12 21s-7-4.5-7-11a4 4 0 017-2.6A4 4 0 0119 10c0 6.5-7 11-7 11z"/></svg></div><h3>Massage &amp; Relaxation Therapy</h3><p>Therapeutic massage and steam therapy to ease tension, improve circulation and help you rest.</p><div class="price">FROM GH₵ 200</div></div>
-    </div>
+    <div class="bento" id="bento"></div>
   </div>
 </section>
 
-<!-- PRODUCTS -->
-<section id="products">
+<!-- ============ SHOP ============ -->
+<style>
+.tabs{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:2.4rem}
+.tab{padding:.7rem 1.3rem;border-radius:999px;border:2px solid rgba(18,56,38,.15);background:#fff;font:600 .9rem 'Plus Jakarta Sans',sans-serif;color:var(--forest);cursor:pointer;transition:.2s;min-height:44px}
+.tab.on,.tab:hover{background:var(--forest);color:var(--ivory);border-color:var(--forest)}
+.pgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.4rem}
+.prod{background:#fff;border-radius:var(--r);overflow:hidden;transition:.35s;display:flex;flex-direction:column;box-shadow:0 2px 0 rgba(18,56,38,.06)}
+.prod:hover{transform:translateY(-8px);box-shadow:var(--shadow)}
+.prod .th{aspect-ratio:1/1;display:grid;place-items:center;position:relative;overflow:hidden}
+.prod .th::before{content:"";position:absolute;width:70%;aspect-ratio:1;border-radius:50%;background:rgba(255,255,255,.45)}
+.prod .th svg{position:relative;width:62%;transition:.5s}
+.prod:hover .th svg{transform:scale(1.08) rotate(-4deg)}
+.prod .tag{position:absolute;left:.9rem;top:.9rem;background:var(--night);color:var(--gold);font-size:.72rem;padding:.3rem .75rem;border-radius:999px;font-weight:700;z-index:2}
+.prod .bd{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;gap:.3rem;flex:1}
+.prod small{color:var(--emerald);font-weight:600;font-size:.78rem}
+.prod h4{font-size:1.25rem}
+.prod p{font-size:.85rem;color:var(--muted);flex:1}
+.prod .row{display:flex;justify-content:space-between;align-items:center;margin-top:.9rem;gap:.5rem}
+.prod .amt{font:700 1.2rem 'Fraunces',serif;color:var(--forest)}
+.prod button{background:var(--forest);border:0;color:var(--ivory);border-radius:999px;padding:.6rem 1rem;font:600 .82rem 'Plus Jakarta Sans',sans-serif;cursor:pointer;transition:.2s;min-height:40px}
+.prod button:hover{background:var(--gold);color:var(--night)}
+@media(max-width:1000px){.pgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:720px){.pgrid{grid-template-columns:1fr 1fr;gap:.9rem}.prod .bd{padding:1rem}.prod .row{flex-direction:column;align-items:stretch}}
+</style>
+<section id="shop">
   <div class="wrap">
-    <div class="section-head reveal">
-      <span class="eyebrow">Our products</span>
-      <h2>Natural products, carefully chosen</h2>
-      <p>Browse a selection of what's on our shelves. Tap <b>Enquire</b> to ask about a product on WhatsApp.</p>
+    <div class="head reveal">
+      <span class="kicker">The Hebron shop</span>
+      <h2>Natural products, <span class="gold-text">carefully chosen</span></h2>
+      <p>A taste of what's on our shelves. Tap <b>Enquire</b> to ask about any product on WhatsApp.</p>
     </div>
     <div class="tabs" id="tabs"></div>
-    <div class="prod-grid" id="prodGrid"></div>
+    <div class="pgrid" id="pgrid"></div>
+    <p style="margin-top:1.4rem;font-size:.85rem;color:var(--muted)">Sample products and prices for preview.</p>
   </div>
 </section>
 
-<!-- PROCESS -->
-<section class="process" id="process">
+<!-- ============ JOURNEY ============ -->
+<style>
+.journey{background:var(--sand)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.5rem;position:relative}
+.steps::before{content:"";position:absolute;top:38px;left:12%;right:12%;height:3px;background:repeating-linear-gradient(90deg,var(--gold) 0 14px,transparent 14px 24px)}
+.step{text-align:center;position:relative}
+.step .n{width:78px;height:78px;border-radius:50%;margin:0 auto 1.4rem;display:grid;place-items:center;font:800 1.8rem 'Fraunces',serif;color:var(--ivory);background:var(--forest);border:6px solid var(--sand);box-shadow:0 0 0 2px var(--gold)}
+.step:nth-child(2) .n{background:var(--emerald)}.step:nth-child(3) .n{background:var(--gold-2)}.step:nth-child(4) .n{background:var(--clay)}
+.step h4{font-size:1.5rem;margin-bottom:.4rem}
+.step p{color:var(--muted);font-size:.93rem;max-width:240px;margin:auto}
+@media(max-width:860px){.steps{grid-template-columns:1fr 1fr;row-gap:2.5rem}.steps::before{display:none}}
+</style>
+<section class="journey" id="journey">
   <div class="wrap">
-    <div class="section-head reveal">
-      <span class="eyebrow" style="color:var(--gold)">How it works</span>
-      <h2>Your path to balance in four steps</h2>
-      <p>Simple, unhurried and always centred on you.</p>
+    <div class="head c reveal">
+      <span class="kicker">Your journey</span>
+      <h2>Four simple steps to <span class="gold-text">balance</span></h2>
     </div>
     <div class="steps">
-      <div class="step reveal"><h4>Book</h4><p>Send an enquiry, call us, or message us on WhatsApp to pick a time.</p></div>
-      <div class="step reveal"><h4>Consult</h4><p>A relaxed one-on-one session about your health, habits and goals.</p></div>
-      <div class="step reveal"><h4>Plan</h4><p>Receive a personal plan with remedies, nutrition and lifestyle steps.</p></div>
-      <div class="step reveal"><h4>Follow up</h4><p>Regular check-ins to track progress and adjust your plan.</p></div>
+      <div class="step reveal"><div class="n">1</div><h4>Book</h4><p>Send an enquiry, call, or message us on WhatsApp to pick a time.</p></div>
+      <div class="step reveal"><div class="n">2</div><h4>Consult</h4><p>A relaxed one-on-one session about your health, habits and goals.</p></div>
+      <div class="step reveal"><div class="n">3</div><h4>Plan</h4><p>Leave with a personal plan: remedies, meals and lifestyle steps.</p></div>
+      <div class="step reveal"><div class="n">4</div><h4>Follow up</h4><p>Regular check-ins to track progress and adjust as you go.</p></div>
     </div>
   </div>
 </section>
 
-<!-- TESTIMONIALS -->
-<section id="testimonials">
+<!-- ============ TESTIMONIALS ============ -->
+<style>
+.tgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4rem}
+.tc{border-radius:var(--r);padding:2.2rem;position:relative}
+.tc:nth-child(1){background:#E7F4DF}.tc:nth-child(2){background:var(--forest);color:var(--ivory)}.tc:nth-child(3){background:#FBEBD0}
+.tc::before{content:"“";font:800 5rem/1 'Fraunces',serif;color:var(--gold);display:block;height:2.6rem}
+.tc q{quotes:none;font:500 1.2rem/1.5 'Fraunces',serif;display:block}
+.tc .who{margin-top:1.5rem;font-weight:700;font-size:.9rem}
+.tc .who span{display:block;font-weight:400;opacity:.7;font-size:.82rem}
+@media(max-width:860px){.tgrid{grid-template-columns:1fr}}
+</style>
+<section id="stories">
   <div class="wrap">
-    <div class="section-head center reveal">
-      <span class="eyebrow">Client stories</span>
-      <h2>Words from our community</h2>
+    <div class="head c reveal">
+      <span class="kicker">Client stories</span>
+      <h2>Words from our <span class="gold-text">community</span></h2>
     </div>
     <div class="tgrid">
-      <div class="tcard reveal"><p class="q">"[Sample testimonial] Replace this with a real quote from a client who has agreed to be featured."</p><div class="who"><div class="av">A</div><div><b>Client Name</b><small>Kumasi</small></div></div></div>
-      <div class="tcard reveal"><p class="q">"[Sample testimonial] Replace this with a real quote from a client who has agreed to be featured."</p><div class="who"><div class="av">K</div><div><b>Client Name</b><small>Accra</small></div></div></div>
-      <div class="tcard reveal"><p class="q">"[Sample testimonial] Replace this with a real quote from a client who has agreed to be featured."</p><div class="who"><div class="av">E</div><div><b>Client Name</b><small>Takoradi</small></div></div></div>
+      <div class="tc reveal"><q>Your client's real words go here, once they've agreed to be featured on the website.</q><div class="who">Client name<span>Kumasi</span></div></div>
+      <div class="tc reveal"><q>Your client's real words go here, once they've agreed to be featured on the website.</q><div class="who">Client name<span>Accra</span></div></div>
+      <div class="tc reveal"><q>Your client's real words go here, once they've agreed to be featured on the website.</q><div class="who">Client name<span>Takoradi</span></div></div>
     </div>
-    <p class="sample-note">Placeholder testimonials: replace with real client feedback before launch.</p>
+    <p style="text-align:center;margin-top:1.4rem;font-size:.85rem;color:var(--muted)">Placeholder cards: replace with real client feedback before launch.</p>
   </div>
 </section>
 
-<!-- CONTACT + ENQUIRY -->
+<!-- ============ CTA ============ -->
+<style>
+.cta{padding:0 0 7rem}
+.cta .box{border-radius:36px;background:linear-gradient(120deg,var(--emerald),var(--forest) 60%);color:var(--ivory);padding:4.5rem;display:grid;grid-template-columns:1.4fr 1fr;gap:2rem;align-items:center;overflow:hidden;position:relative}
+.cta .box::after{content:"";position:absolute;right:-80px;bottom:-120px;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle,var(--gold),var(--clay));opacity:.9}
+.cta h2{color:var(--ivory);font-size:clamp(2.2rem,4.5vw,3.6rem)}
+.cta p{color:rgba(251,247,238,.8);margin-top:1rem;font-size:1.07rem}
+.cta .acts{display:flex;flex-direction:column;gap:1rem;position:relative;z-index:2}
+@media(max-width:860px){.cta .box{grid-template-columns:1fr;padding:2.6rem 1.6rem}.cta .box::after{width:220px;height:220px;bottom:-110px}}
+</style>
+<section class="cta">
+  <div class="wrap">
+    <div class="box reveal">
+      <div><h2>Begin your wellness journey <span class="gold-text">today</span>.</h2><p>Book a consultation in under a minute. Walk-ins are welcome too.</p></div>
+      <div class="acts">
+        <a href="#contact" class="btn btn-gold">Book a consultation</a>
+        <a href="#" class="btn btn-line wa-link">Chat on WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<style>
+.contact{background:var(--sand)}
+.cgrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:2rem}
+.info{background:var(--night);color:var(--ivory);border-radius:var(--r);padding:2.6rem;display:flex;flex-direction:column;gap:1.6rem;position:relative;overflow:hidden}
+.info h3{color:var(--ivory);font-size:2.1rem}
+.info ul{list-style:none;display:grid;gap:1.2rem}
+.info li{display:flex;gap:1rem;align-items:flex-start}
+.info li i{width:44px;height:44px;border-radius:14px;background:rgba(232,182,76,.15);display:grid;place-items:center;flex:none}
+.info small{display:block;color:var(--gold);font-size:.78rem;font-weight:600}
+.hrs{display:grid;gap:.45rem;font-size:.92rem;border-top:1px solid rgba(251,247,238,.15);padding-top:1.3rem}
+.hrs div{display:flex;justify-content:space-between;gap:1rem}
+.mapcard{margin-top:auto;border-radius:18px;background:#173F2C;padding:1.2rem;display:flex;align-items:center;gap:1rem}
+.mapcard svg{flex:none}
+.mapcard a{color:var(--gold);font-weight:700;font-size:.9rem}
+form{background:#fff;border-radius:var(--r);padding:2.6rem;box-shadow:var(--shadow)}
+form h3{font-size:2.1rem}
+form>p{color:var(--muted);margin:.5rem 0 1.8rem}
+.fg{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.f{display:flex;flex-direction:column;gap:.4rem}.f.full{grid-column:1/-1}
+label{font-size:.85rem;font-weight:600;color:var(--forest)}
+input,select,textarea{font:16px 'Plus Jakarta Sans',sans-serif;padding:.9rem 1rem;border-radius:14px;border:2px solid #E6E0D2;background:var(--ivory);color:var(--ink);transition:.2s;width:100%}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gold);background:#fff}
+textarea{min-height:120px;resize:vertical}
+.fa{display:flex;gap:.8rem;margin-top:1.5rem;flex-wrap:wrap}
+.btn-wa{background:#1FAF5A;color:#fff}.btn-wa:hover{background:#178A47;transform:translateY(-2px)}
+.btn-out{border-color:var(--forest);color:var(--forest)}.btn-out:hover{background:var(--forest);color:var(--ivory)}
+.note{font-size:.82rem;color:var(--muted);margin-top:1rem}
+@media(max-width:900px){.cgrid{grid-template-columns:1fr}}
+@media(max-width:560px){.fg{grid-template-columns:1fr}form,.info{padding:1.7rem}.fa .btn{flex:1 1 100%}}
+</style>
 <section class="contact" id="contact">
   <div class="wrap">
-    <div class="section-head center reveal">
-      <span class="eyebrow">Get in touch</span>
-      <h2>Book a visit or send an enquiry</h2>
-      <p>Tell us what you need and we'll get back to you, usually within a few hours during opening times.</p>
+    <div class="head c reveal">
+      <span class="kicker">Get in touch</span>
+      <h2>Book a visit or <span class="gold-text">send an enquiry</span></h2>
+      <p>We usually reply within a few hours during opening times.</p>
     </div>
-    <div class="contact-grid">
-      <div class="info-card reveal">
+    <div class="cgrid">
+      <div class="info reveal">
         <h3>Visit Hebron</h3>
-        <p>Walk-ins are welcome, but booking ahead means no waiting.</p>
-        <ul class="info-list">
-          <li><div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C9A961" stroke-width="2"><path d="M12 22s7-6 7-12a7 7 0 10-14 0c0 6 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></div><div><small>Address</small>12 Wellness Avenue, Adum, Kumasi, Ghana</div></li>
-          <li><div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C9A961" stroke-width="2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8 9.9a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.5c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"/></svg></div><div><small>Phone / WhatsApp</small><a href="tel:+233240000000">+233 24 000 0000</a></div></li>
-          <li><div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C9A961" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg></div><div><small>Email</small><a href="mailto:hello@hebronwellness.com">hello@hebronwellness.com</a></div></li>
+        <ul>
+          <li><i><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E8B64C" stroke-width="2"><path d="M12 22s7-6 7-12a7 7 0 10-14 0c0 6 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></i><div><small>Address</small><span id="cAddr"></span></div></li>
+          <li><i><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E8B64C" stroke-width="2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8 9.9a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.5c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"/></svg></i><div><small>Phone / WhatsApp</small><a id="cPhone"></a></div></li>
+          <li><i><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E8B64C" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg></i><div><small>Email</small><a id="cEmail"></a></div></li>
         </ul>
-        <div class="hours">
-          <div><span>Monday – Friday</span><span>8:00am – 6:00pm</span></div>
-          <div><span>Saturday</span><span>9:00am – 4:00pm</span></div>
-          <div><span>Sunday</span><span>Closed</span></div>
+        <div class="hrs" id="hrs"></div>
+        <div class="mapcard">
+          <svg width="56" height="56" viewBox="0 0 56 56"><rect width="56" height="56" rx="14" fill="#E8B64C"/><path d="M14 18l9-4 10 4 9-4v24l-9 4-10-4-9 4z" fill="#FBF7EE"/><path d="M23 14v24M33 18v24" stroke="#C98F22" stroke-width="2"/><circle cx="28" cy="27" r="4" fill="#E07A4F"/></svg>
+          <div><span style="font-size:.9rem;opacity:.8">Find us easily</span><br><a id="mapLink" href="#" target="_blank" rel="noopener">Open in Google Maps →</a></div>
         </div>
       </div>
 
-      <form class="enquiry reveal" id="enquiryForm" novalidate>
+      <form id="enq" class="reveal" novalidate>
         <h3>Send an enquiry</h3>
-        <p>Your message opens in WhatsApp (or email) so it reaches us straight away.</p>
-        <div class="fgrid">
-          <div class="field"><label for="name">Full name *</label><input id="name" required placeholder="Ama Mensah"></div>
-          <div class="field"><label for="phone">Phone number *</label><input id="phone" type="tel" required placeholder="024 000 0000"></div>
-          <div class="field"><label for="email">Email</label><input id="email" type="email" placeholder="you@example.com"></div>
-          <div class="field"><label for="type">I'm enquiring about *</label>
-            <select id="type" required>
-              <option value="">Choose one…</option>
-              <option>Booking a consultation</option>
-              <option>Ordering a product</option>
-              <option>Detox / cleanse program</option>
-              <option>Massage &amp; relaxation therapy</option>
-              <option>Wellness screening</option>
-              <option>Something else</option>
-            </select></div>
-          <div class="field"><label for="date">Preferred date</label><input id="date" type="date"></div>
-          <div class="field"><label for="product">Product (if ordering)</label><input id="product" placeholder="e.g. Moringa Leaf Capsules"></div>
-          <div class="field full"><label for="msg">Message *</label><textarea id="msg" required placeholder="Tell us a little about what you're looking for…"></textarea></div>
+        <p>Your message opens in WhatsApp or email, so it reaches us straight away.</p>
+        <div class="fg">
+          <div class="f"><label for="name">Full name *</label><input id="name" autocomplete="name" placeholder="Ama Mensah"></div>
+          <div class="f"><label for="phone">Phone number *</label><input id="phone" type="tel" autocomplete="tel" placeholder="024 000 0000"></div>
+          <div class="f"><label for="email">Email</label><input id="email" type="email" autocomplete="email" placeholder="you@example.com"></div>
+          <div class="f"><label for="type">I'm enquiring about *</label>
+            <select id="type"><option value="">Choose one…</option><option>Booking a consultation</option><option>Ordering a product</option><option>Detox / cleanse program</option><option>Massage &amp; relaxation therapy</option><option>Wellness screening</option><option>Something else</option></select></div>
+          <div class="f"><label for="date">Preferred date</label><input id="date" type="date"></div>
+          <div class="f"><label for="product">Product (if ordering)</label><input id="product" placeholder="e.g. Moringa Leaf Capsules"></div>
+          <div class="f full"><label for="msg">Message *</label><textarea id="msg" placeholder="Tell us a little about what you're looking for…"></textarea></div>
         </div>
-        <div class="form-actions">
-          <button type="submit" class="btn btn-dark" data-via="whatsapp">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2s-1 .3-3.4-.7a11.6 11.6 0 01-4.5-4c-.4-.6-1-1.6-1-3s.8-2.1 1-2.4a1.1 1.1 0 01.8-.4h.6c.2 0 .4 0 .7.5l1 2.3a.6.6 0 010 .6l-.4.6-.5.5c-.2.2-.3.4-.1.7a8 8 0 001.5 1.9 7.5 7.5 0 002.2 1.4c.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2.2 1c.3.2.5.3.6.4a2.6 2.6 0 01-.2 1.5z"/></svg>
-            Send via WhatsApp</button>
-          <button type="submit" class="btn" style="border-color:var(--forest);color:var(--forest)" data-via="email">Send via email</button>
+        <div class="fa">
+          <button type="submit" class="btn btn-wa" data-via="whatsapp"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2s-1 .3-3.4-.7a11.6 11.6 0 01-4.5-4c-.4-.6-1-1.6-1-3s.8-2.1 1-2.4a1.1 1.1 0 01.8-.4h.6c.2 0 .4 0 .7.5l1 2.3a.6.6 0 010 .6l-.4.6-.5.5c-.2.2-.3.4-.1.7a8 8 0 001.5 1.9 7.5 7.5 0 002.2 1.4c.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2.2 1c.3.2.5.3.6.4a2.6 2.6 0 01-.2 1.5z"/></svg>Send via WhatsApp</button>
+          <button type="submit" class="btn btn-out" data-via="email">Send via email</button>
         </div>
-        <p class="form-note" id="formNote">* Required. Please don't include sensitive medical records here; bring them to your consultation.</p>
+        <p class="note" id="note">* Required. Please bring medical records to your visit rather than sending them here.</p>
       </form>
     </div>
-
-    <!-- CONFIG: replace the q= value with your real address -->
-    <iframe class="map reveal" title="Hebron location map" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-      src="https://maps.google.com/maps?q=Adum%2C%20Kumasi%2C%20Ghana&z=15&output=embed"></iframe>
   </div>
 </section>
-</main>
 
+<!-- ============ FOOTER ============ -->
+<style>
+footer{background:var(--night);color:rgba(251,247,238,.7);padding:5rem 0 2rem;font-size:.92rem}
+.fc{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2.5rem}
+footer h5{color:var(--gold);font-size:.85rem;margin-bottom:1rem;font-weight:700}
+footer ul{list-style:none;display:grid;gap:.6rem}
+footer a:hover{color:var(--gold)}
+.big{font:800 clamp(3.5rem,13vw,11rem)/.9 'Fraunces',serif;color:transparent;-webkit-text-stroke:1.5px rgba(232,182,76,.35);margin:3.5rem 0 2rem;text-align:center;letter-spacing:-.03em}
+.disc{border-top:1px solid rgba(251,247,238,.1);padding-top:1.6rem;font-size:.82rem;display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap}
+.disc p{max-width:760px}
+.wa{position:fixed;right:20px;bottom:20px;width:62px;height:62px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 12px 28px -6px rgba(0,0,0,.4);z-index:60;transition:.25s}
+.wa::before{content:"";position:absolute;inset:0;border-radius:50%;background:#25D366;animation:pulse 2.4s infinite;z-index:-1}
+@keyframes pulse{70%{transform:scale(1.5);opacity:0}100%{opacity:0}}
+.wa:hover{transform:scale(1.08)}
+@media(max-width:860px){.fc{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.fc{grid-template-columns:1fr}}
+</style>
 <footer>
   <div class="wrap">
-    <div class="fcols">
-      <div>
-        <div class="logo" style="margin-bottom:1rem">
-          <div class="logo-mark" style="background:var(--gold)"><svg width="24" height="24" viewBox="0 0 64 64"><path d="M32 6C18 20 12 34 18 46c3 6 8 10 14 12 6-2 11-6 14-12 6-12 0-26-14-40z" fill="#1F3A2E"/></svg></div>
-          <div class="logo-text">Hebron<small>Naturopathic Health Centre</small></div>
-        </div>
-        <p>Natural, personal wellness care for families across Ghana.</p>
-      </div>
-      <div><h5>Explore</h5><ul><li><a href="#about">About us</a></li><li><a href="#services">Services</a></li><li><a href="#products">Products</a></li><li><a href="#contact">Contact</a></li></ul></div>
+    <div class="fc">
+      <div><a class="logo" href="#home" style="margin-bottom:1rem"><span class="logo-mark"><svg width="24" height="24" viewBox="0 0 64 64"><path d="M32 6C18 20 12 34 18 46c3 6 8 10 14 12 6-2 11-6 14-12 6-12 0-26-14-40z" fill="#0B2418"/></svg></span><span><b>Hebron</b><small>NATUROPATHIC HEALTH CENTRE</small></span></a><p>Natural, personal wellness care for families across Ghana.</p></div>
+      <div><h5>Explore</h5><ul><li><a href="#about">About us</a></li><li><a href="#services">Services</a></li><li><a href="#shop">Shop</a></li><li><a href="#contact">Contact</a></li></ul></div>
       <div><h5>Services</h5><ul><li>Consultations</li><li>Herbal medicine</li><li>Nutrition coaching</li><li>Detox programs</li></ul></div>
-      <div><h5>Connect</h5><ul><li><a href="#" aria-label="Facebook">Facebook</a></li><li><a href="#" aria-label="Instagram">Instagram</a></li><li><a href="#" aria-label="TikTok">TikTok</a></li><li><a href="tel:+233240000000">+233 24 000 0000</a></li></ul></div>
+      <div><h5>Follow us</h5><ul><li><a href="#">Facebook</a></li><li><a href="#">Instagram</a></li><li><a href="#">TikTok</a></li><li><a class="wa-link" href="#">WhatsApp</a></li></ul></div>
     </div>
-    <div class="disclaimer">
+    <div class="big">Hebron</div>
+    <div class="disc">
       <p><b>Health notice:</b> Information on this website is for general wellness education and is not a substitute for medical diagnosis or treatment. Natural products can interact with prescription medicines. Always tell your doctor about any remedies you take, and seek urgent medical care in an emergency.</p>
       <p>© <span id="yr"></span> Hebron Naturopathic Health Centre</p>
     </div>
   </div>
 </footer>
 
-<a class="wa" id="waFloat" href="#" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
-  <svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2s-1 .3-3.4-.7a11.6 11.6 0 01-4.5-4c-.4-.6-1-1.6-1-3s.8-2.1 1-2.4a1.1 1.1 0 01.8-.4h.6c.2 0 .4 0 .7.5l1 2.3a.6.6 0 010 .6l-.4.6-.5.5c-.2.2-.3.4-.1.7a8 8 0 001.5 1.9 7.5 7.5 0 002.2 1.4c.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2.2 1c.3.2.5.3.6.4a2.6 2.6 0 01-.2 1.5z"/></svg>
-</a>
+<a class="wa wa-link" href="#" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2s-1 .3-3.4-.7a11.6 11.6 0 01-4.5-4c-.4-.6-1-1.6-1-3s.8-2.1 1-2.4a1.1 1.1 0 01.8-.4h.6c.2 0 .4 0 .7.5l1 2.3a.6.6 0 010 .6l-.4.6-.5.5c-.2.2-.3.4-.1.7a8 8 0 001.5 1.9 7.5 7.5 0 002.2 1.4c.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2.2 1c.3.2.5.3.6.4a2.6 2.6 0 01-.2 1.5z"/></svg></a>
 
 <script>
-/* ================= CONFIG: edit these ================= */
+{
+/* ================= CONFIG: edit your real details here ================= */
 const CONFIG = {
-  whatsapp: "233240000000",            // full number, no + or spaces
+  businessName: "Hebron Naturopathic Health Centre",
+  whatsapp: "233240000000",               // full number, no + or spaces
+  phoneDisplay: "+233 24 000 0000",
   email: "hello@hebronwellness.com",
-  businessName: "Hebron Naturopathic Health Centre"
+  address: "12 Wellness Avenue, Adum, Kumasi, Ghana",
+  mapsQuery: "Adum, Kumasi, Ghana",       // what Google Maps should search for
+  hours: [["Monday – Friday","8:00am – 6:00pm"],["Saturday","9:00am – 4:00pm"],["Sunday","Closed"]]
 };
 
-/* Products: edit freely. palette = thumbnail colours */
-const PRODUCTS = [
-  {name:"Moringa Leaf Capsules", cat:"Supplements", desc:"Nutrient-rich moringa, 60 capsules.", price:"GH₵ 85", tag:"Bestseller", c:["#DDE6D5","#5E8A6C"]},
-  {name:"Prekese Wellness Tea", cat:"Herbal Teas", desc:"Traditional Ghanaian blend, 20 sachets.", price:"GH₵ 45", tag:"Local", c:["#F1E4C8","#B08F45"]},
-  {name:"Hibiscus & Ginger Tea", cat:"Herbal Teas", desc:"Bright, warming loose-leaf tea, 100g.", price:"GH₵ 40", c:["#F2D9D5","#9C4A45"]},
-  {name:"Shea & Neem Body Butter", cat:"Skin Care", desc:"Unrefined shea with neem oil, 200ml.", price:"GH₵ 60", tag:"Natural", c:["#F3ECDD","#8C7A55"]},
-  {name:"Black Seed Oil", cat:"Oils", desc:"Cold-pressed Nigella sativa oil, 100ml.", price:"GH₵ 95", c:["#E3E2DA","#2E2E28"]},
-  {name:"Baobab Fruit Powder", cat:"Supplements", desc:"Rich in vitamin C and fibre, 250g.", price:"GH₵ 70", c:["#F4EBD6","#C9A961"]},
-  {name:"Lemongrass Essential Oil", cat:"Oils", desc:"Steam-distilled aromatherapy oil, 30ml.", price:"GH₵ 55", c:["#E7EED8","#7C9A4B"]},
-  {name:"Turmeric & Black Pepper", cat:"Supplements", desc:"Curcumin with piperine, 60 capsules.", price:"GH₵ 90", tag:"New", c:["#F6E3C2","#D08A2E"]},
+/* Services: the first one is the big featured card */
+const SERVICES = [
+  {t:"Naturopathic Consultation", d:"A full review of your health history, diet, sleep and lifestyle, followed by a personal natural wellness plan you can actually follow.", p:"From GH₵ 150", bg:"", ic:"M8 3v4a4 4 0 008 0V3M12 11v4a4 4 0 004 4h1"},
+  {t:"Herbal Medicine", d:"Carefully prepared herbal formulas and teas, explained clearly before you take them.", p:"From GH₵ 80", bg:"#E7F4DF", ic:"M12 22c5-3 8-7 8-12a8 8 0 00-16 0c0 5 3 9 8 12zM12 7v10"},
+  {t:"Nutrition Coaching", d:"Meal plans built on local Ghanaian foods for energy, digestion and healthy weight.", p:"From GH₵ 120", bg:"#FBEBD0", ic:"M12 2a5 5 0 015 5c0 4-5 6-5 13 0-7-5-9-5-13a5 5 0 015-5z"},
+  {t:"Wellness Screening", d:"Blood pressure, blood sugar, BMI and body composition checks to track your progress.", p:"From GH₵ 50", bg:"#DDEBF3", ic:"M3 12h4l3-8 4 16 3-8h4"},
+  {t:"Detox Programs", d:"Gentle, supervised 7, 14 and 21-day programs with diet, hydration and herbal support.", p:"From GH₵ 350", bg:"#FCE3D6", ic:"M4 14c4-8 12-8 16 0M8 18h8M12 4v4"},
+  {t:"Massage & Steam Therapy", d:"Therapeutic massage and steam sessions to ease tension and help you rest.", p:"From GH₵ 200", bg:"#EDE4F5", ic:"M12 21s-7-4.5-7-11a4 4 0 017-2.6A4 4 0 0119 10c0 6.5-7 11-7 11z"}
 ];
-/* ===================================================== */
 
-const wa = (text) => `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(text)}`;
-document.getElementById('waFloat').href = wa(`Hello ${CONFIG.businessName}, I'd like to make an enquiry.`);
-document.getElementById('yr').textContent = new Date().getFullYear();
+/* Products: kind = bottle | tea | jar | dropper | pouch ; c = [background, product colour] */
+const PRODUCTS = [
+  {name:"Moringa Leaf Capsules", cat:"Supplements", desc:"Nutrient-rich moringa, 60 capsules.", price:"GH₵ 85", tag:"Bestseller", kind:"bottle", c:["#D8EDCB","#2E8B57"]},
+  {name:"Prekese Wellness Tea", cat:"Herbal Teas", desc:"Traditional Ghanaian blend, 20 sachets.", price:"GH₵ 45", tag:"Local favourite", kind:"tea", c:["#F8E2B4","#C98F22"]},
+  {name:"Hibiscus & Ginger Tea", cat:"Herbal Teas", desc:"Bright, warming loose-leaf tea, 100g.", price:"GH₵ 40", kind:"tea", c:["#F7D3D0","#B23A48"]},
+  {name:"Shea & Neem Body Butter", cat:"Skin Care", desc:"Unrefined shea with neem oil, 200ml.", price:"GH₵ 60", tag:"Natural", kind:"jar", c:["#F4E9D8","#8C6A3F"]},
+  {name:"Black Seed Oil", cat:"Oils", desc:"Cold-pressed Nigella sativa oil, 100ml.", price:"GH₵ 95", kind:"dropper", c:["#E2E4DC","#24302A"]},
+  {name:"Baobab Fruit Powder", cat:"Supplements", desc:"Rich in vitamin C and fibre, 250g.", price:"GH₵ 70", kind:"pouch", c:["#FBEBD0","#E07A4F"]},
+  {name:"Lemongrass Essential Oil", cat:"Oils", desc:"Steam-distilled aromatherapy oil, 30ml.", price:"GH₵ 55", kind:"dropper", c:["#E5F2CF","#6E9B2F"]},
+  {name:"Turmeric & Black Pepper", cat:"Supplements", desc:"Curcumin with piperine, 60 capsules.", price:"GH₵ 90", tag:"New", kind:"bottle", c:["#FCE2B8","#E08A1E"]}
+];
+/* ===================================================================== */
 
-// Products + filter tabs
-const cats = ["All", ...new Set(PRODUCTS.map(p => p.cat))];
-const tabs = document.getElementById('tabs'), grid = document.getElementById('prodGrid');
-function bottle(c){return `<svg viewBox="0 0 120 120" width="55%"><rect x="44" y="14" width="32" height="14" rx="4" fill="${c[1]}"/><rect x="34" y="28" width="52" height="80" rx="14" fill="${c[1]}" opacity=".9"/><rect x="40" y="52" width="40" height="32" rx="4" fill="#F7F3EA"/><path d="M60 58c-6 6-8 12-5 18 1.5 2 3 3 5 4 2-1 3.5-2 5-4 3-6 1-12-5-18z" fill="${c[1]}"/></svg>`}
-function render(cat){
-  grid.innerHTML = PRODUCTS.filter(p => cat==="All" || p.cat===cat).map(p => `
-    <article class="prod">
-      <div class="thumb" style="background:${p.c[0]}">${p.tag?`<span class="tag">${p.tag}</span>`:""}${bottle(p.c)}</div>
-      <div class="body"><h4>${p.name}</h4><p>${p.desc}</p>
-        <div class="row"><span class="amt">${p.price}</span><button data-p="${p.name}">Enquire</button></div></div>
-    </article>`).join("");
-  [...tabs.children].forEach(t => t.classList.toggle('active', t.textContent===cat));
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, m => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+const wa = t => `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(t)}`;
+
+// Contact details
+$('cAddr').textContent = CONFIG.address;
+$('cPhone').textContent = CONFIG.phoneDisplay; $('cPhone').href = 'tel:+' + CONFIG.whatsapp;
+$('cEmail').textContent = CONFIG.email; $('cEmail').href = 'mailto:' + CONFIG.email;
+$('mapLink').href = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(CONFIG.mapsQuery);
+$('hrs').innerHTML = CONFIG.hours.map(h => `<div><span>${esc(h[0])}</span><span>${esc(h[1])}</span></div>`).join('');
+document.querySelectorAll('.wa-link').forEach(a => { a.href = wa(`Hello ${CONFIG.businessName}, I'd like to make an enquiry.`); a.target = '_blank'; a.rel = 'noopener'; });
+$('yr').textContent = new Date().getFullYear();
+
+// Marquee
+const words = ["Herbal medicine","Nutrition coaching","Detox programs","Wellness screening","Massage therapy","Natural products"];
+const strip = words.map(w => `<span>${w}</span>`).join('');
+$('mq').innerHTML = strip + strip;
+
+// Services
+$('bento').innerHTML = SERVICES.map((s,i) => `
+  <article class="svc reveal ${i===0?'feat':''}" style="${s.bg?`background:${s.bg}`:''}">
+    <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#123826" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="${s.ic}"/></svg></div>
+    <h3>${esc(s.t)}</h3><p>${esc(s.d)}</p><span class="pr">${esc(s.p)}</span>
+    ${i===0?`<svg class="ill" viewBox="0 0 240 150"><ellipse cx="120" cy="135" rx="90" ry="10" fill="#0B2418" opacity=".15"/><rect x="40" y="40" width="160" height="90" rx="16" fill="#FBF7EE"/><rect x="58" y="60" width="60" height="8" rx="4" fill="#1F7A52"/><rect x="58" y="78" width="100" height="6" rx="3" fill="#123826" opacity=".25"/><rect x="58" y="92" width="80" height="6" rx="3" fill="#123826" opacity=".25"/><circle cx="170" cy="70" r="16" fill="#8CCB6E"/><path d="M170 60c-6 6-7 12-4 16 1 2 2 3 4 4 2-1 3-2 4-4 3-4 2-10-4-16z" fill="#123826"/><path d="M58 112h40" stroke="#E07A4F" stroke-width="6" stroke-linecap="round"/></svg>`:''}
+  </article>`).join('');
+
+// Product illustrations
+function art(k, c){
+  const a = c[1];
+  if(k==='tea') return `<svg viewBox="0 0 120 120"><path d="M30 34h60l6 70H24z" fill="${a}"/><path d="M30 34l10-14h40l10 14z" fill="${a}" opacity=".75"/><rect x="36" y="52" width="48" height="34" rx="6" fill="#FBF7EE"/><path d="M60 58c-7 7-9 14-5 20 1.5 2 3 3 5 4 2-1 3.5-2 5-4 4-6 2-13-5-20z" fill="${a}"/></svg>`;
+  if(k==='jar') return `<svg viewBox="0 0 120 120"><rect x="28" y="26" width="64" height="18" rx="6" fill="${a}"/><rect x="24" y="44" width="72" height="58" rx="16" fill="#FBF7EE" stroke="${a}" stroke-width="4"/><rect x="34" y="58" width="52" height="28" rx="6" fill="${a}"/><circle cx="60" cy="72" r="7" fill="#FBF7EE"/></svg>`;
+  if(k==='dropper') return `<svg viewBox="0 0 120 120"><rect x="52" y="8" width="16" height="22" rx="8" fill="#123826"/><rect x="48" y="28" width="24" height="12" rx="3" fill="#E8B64C"/><path d="M40 40h40v56a12 12 0 01-12 12H52a12 12 0 01-12-12z" fill="${a}"/><rect x="46" y="58" width="28" height="30" rx="4" fill="#FBF7EE"/><path d="M60 64c-5 5-6 10-4 14 1 1 2 2 4 3 2-1 3-2 4-3 2-4 1-9-4-14z" fill="${a}"/></svg>`;
+  if(k==='pouch') return `<svg viewBox="0 0 120 120"><path d="M30 24h60l4 80H26z" fill="${a}"/><rect x="30" y="18" width="60" height="10" rx="3" fill="${a}" opacity=".7"/><circle cx="60" cy="66" r="20" fill="#FBF7EE"/><circle cx="60" cy="66" r="10" fill="#E8B64C"/><path d="M54 52c4-6 10-6 12-6" stroke="#123826" stroke-width="3" fill="none" stroke-linecap="round"/></svg>`;
+  return `<svg viewBox="0 0 120 120"><rect x="42" y="10" width="36" height="16" rx="5" fill="#123826"/><rect x="32" y="26" width="56" height="84" rx="16" fill="${a}"/><rect x="38" y="50" width="44" height="36" rx="6" fill="#FBF7EE"/><path d="M60 56c-6 6-8 12-5 18 1.5 2 3 3 5 4 2-1 3.5-2 5-4 3-6 1-12-5-18z" fill="${a}"/></svg>`;
 }
-tabs.innerHTML = cats.map(c => `<button class="tab">${c}</button>`).join("");
-tabs.addEventListener('click', e => { if(e.target.classList.contains('tab')) render(e.target.textContent); });
-grid.addEventListener('click', e => {
-  const n = e.target.dataset.p; if(!n) return;
-  window.open(wa(`Hello ${CONFIG.businessName}, I'd like to know more about: ${n}.`), '_blank');
-});
-render("All");
+
+// Shop + filter
+const cats = ["All", ...new Set(PRODUCTS.map(p => p.cat))];
+let cat = "All";
+function draw(){
+  $('tabs').innerHTML = cats.map(c => `<button class="tab ${c===cat?'on':''}">${esc(c)}</button>`).join('');
+  $('pgrid').innerHTML = PRODUCTS.filter(p => cat==="All" || p.cat===cat).map(p => `
+    <article class="prod">
+      <div class="th" style="background:linear-gradient(150deg,${p.c[0]},#fff)">${p.tag?`<span class="tag">${esc(p.tag)}</span>`:''}${art(p.kind,p.c)}</div>
+      <div class="bd"><small>${esc(p.cat)}</small><h4>${esc(p.name)}</h4><p>${esc(p.desc)}</p>
+        <div class="row"><span class="amt">${esc(p.price)}</span><button data-p="${esc(p.name)}">Enquire</button></div></div>
+    </article>`).join('');
+}
+$('tabs').addEventListener('click', e => { if(e.target.classList.contains('tab')){ cat = e.target.textContent; draw(); } });
+$('pgrid').addEventListener('click', e => { const n = e.target.dataset.p; if(n) window.open(wa(`Hello ${CONFIG.businessName}, I'd like to know more about: ${n}.`), '_blank'); });
+draw();
 
 // Enquiry form -> WhatsApp or email
-const form = document.getElementById('enquiryForm'); let via = "whatsapp";
-form.querySelectorAll('button[type=submit]').forEach(b => b.addEventListener('click', () => via = b.dataset.via));
-form.addEventListener('submit', e => {
+let via = "whatsapp";
+document.querySelectorAll('#enq button[type=submit]').forEach(b => b.addEventListener('click', () => via = b.dataset.via));
+$('enq').addEventListener('submit', e => {
   e.preventDefault();
-  const v = id => document.getElementById(id).value.trim();
-  const required = ['name','phone','type','msg'];
-  const missing = required.filter(id => !v(id));
-  required.forEach(id => document.getElementById(id).style.borderColor = missing.includes(id) ? '#B5523B' : '');
-  const note = document.getElementById('formNote');
-  if(missing.length){ note.textContent = "Please fill in the highlighted fields."; note.style.color = '#B5523B'; return; }
+  const v = id => $(id).value.trim();
+  const req = ['name','phone','type','msg'];
+  const miss = req.filter(id => !v(id));
+  req.forEach(id => $(id).style.borderColor = miss.includes(id) ? '#D2553A' : '');
+  const note = $('note');
+  if(miss.length){ note.textContent = "Please fill in the highlighted fields."; note.style.color = '#D2553A'; return; }
+  const opt = (id, label) => v(id) ? `${label}: ${v(id)}` : null;
   const text = [`New enquiry for ${CONFIG.businessName}`, `Name: ${v('name')}`, `Phone: ${v('phone')}`,
-    v('email') && `Email: ${v('email')}`, `About: ${v('type')}`, v('date') && `Preferred date: ${v('date')}`,
-    v('product') && `Product: ${v('product')}`, ``, v('msg')].filter(x => x !== "" && x !== false).join("\n");
-  if(via === "email") location.href = `mailto:${CONFIG.email}?subject=${encodeURIComponent("Website enquiry – " + v('type'))}&body=${encodeURIComponent(text)}`;
+    opt('email','Email'), `About: ${v('type')}`, opt('date','Preferred date'), opt('product','Product'),
+    '', v('msg')].filter(x => x !== null).join('\n');
+  if(via === 'email') location.href = `mailto:${CONFIG.email}?subject=${encodeURIComponent('Website enquiry – ' + v('type'))}&body=${encodeURIComponent(text)}`;
   else window.open(wa(text), '_blank');
-  note.textContent = "Thank you! Your message is ready to send. We'll reply shortly."; note.style.color = 'var(--forest)';
+  note.textContent = "Thank you! Your message is ready to send. We'll reply shortly."; note.style.color = 'var(--emerald)';
 });
 
-// Close mobile menu on link click
-document.querySelectorAll('#menu a').forEach(a => a.addEventListener('click', () => document.getElementById('menu').classList.remove('open')));
+// Header turns solid on scroll; close mobile menu on click
+const hdr = $('hdr');
+const onScroll = () => hdr.classList.toggle('solid', scrollY > 40);
+addEventListener('scroll', onScroll, {passive:true}); onScroll();
+document.querySelectorAll('#menu a').forEach(a => a.addEventListener('click', () => $('menu').classList.remove('open')));
+
+// Count-up stats
+const countUp = el => { const n = +el.dataset.n, t0 = performance.now(), d = 1600;
+  const step = t => { const k = Math.min(1,(t-t0)/d), val = Math.round(n*(1-Math.pow(1-k,3)));
+    el.textContent = val.toLocaleString() + (k===1 ? '+' : ''); if(k<1) requestAnimationFrame(step); };
+  requestAnimationFrame(step); };
 
 // Reveal on scroll
-const io = new IntersectionObserver(es => es.forEach(en => { if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target);} }), {threshold:.12});
+const io = new IntersectionObserver(es => es.forEach(en => { if(!en.isIntersecting) return;
+  en.target.classList.add('in'); en.target.querySelectorAll('[data-n]').forEach(countUp); io.unobserve(en.target); }), {threshold:.12});
 document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+}
 </script>
 </body>
 </html>
