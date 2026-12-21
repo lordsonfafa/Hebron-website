@@ -8,7 +8,7 @@ A one-page website for Hebron, made to host free on GitHub Pages. All the code i
    - Repository name: `hebron-website`
    - Set it to **Public**, then click **Create repository**
 2. On the new repo page, click **uploading an existing file**
-3. Drag in `index.html`, `README.md` and `.nojekyll`, then click **Commit changes**
+3. Drag in `index.html`, `README.md`, `.nojekyll` **and the `images` folder** (drag the whole folder so the photos keep their `images/` path), then click **Commit changes**
 4. Go to **Settings → Pages**
    - Source: **Deploy from a branch**
    - Branch: **main**, folder **/ (root)**, then click **Save**
@@ -54,3 +54,7 @@ GitHub Pages can't run a server, so the form puts the customer's details into a 
 
 ## Before launch
 Naturopathic sites should avoid promising to cure or treat diseases. The text here talks about wellness support and includes a health notice in the footer. Keep that tone when you add your own product descriptions.
+
+## Photos
+All photos and the logo are in the `images/` folder. To swap one, upload a new file with the **same name** (e.g. `images/honey.jpg`).
+To add a photo for Valemix Tea, upload `images/valemix.jpg`, then in `index.html` find `Hebron Valemix Tea` in `const PRODUCTS` and add `img:"images/valemix.jpg",` to that line.
