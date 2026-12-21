@@ -141,17 +141,6 @@ nav a:hover{color:var(--gold)}
   </div>
 </section>
 
-<!-- ============ MARQUEE ============ -->
-<style>
-.mwrap{overflow:hidden;margin-top:-2.6rem;padding:1.4rem 0;position:relative;z-index:5}
-.marq{background:var(--gold);color:var(--night);overflow:hidden;padding:1.1rem 0;transform:rotate(-1.2deg);margin-left:-5%;width:110%;box-shadow:0 10px 30px -15px rgba(0,0,0,.4);border-block:6px solid transparent;border-image:var(--kente) 6}
-.marq div{display:flex;gap:3rem;width:max-content;animation:mq 34s linear infinite;font:700 1.35rem 'Fraunces',serif;white-space:nowrap}
-.marq span{display:flex;align-items:center;gap:3rem}
-.marq span::after{content:"✦";font-size:1rem;color:var(--forest)}
-@keyframes mq{to{transform:translateX(-50%)}}
-</style>
-<div class="mwrap" aria-hidden="true"><div class="marq"><div id="mq"></div></div></div>
-
 <!-- ============ PURPOSE ============ -->
 <style>
 .purpose .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:4rem;align-items:center}
@@ -549,11 +538,6 @@ $('mapLink').href = 'https://www.google.com/maps/search/?api=1&query=' + encodeU
 document.querySelectorAll('.tel-link').forEach(a => a.href = 'tel:+' + CONFIG.whatsapp);
 document.querySelectorAll('.wa-link').forEach(a => { a.href = wa(`Hello ${CONFIG.businessName}, I'd like to make an enquiry.`); a.target = '_blank'; a.rel = 'noopener'; });
 $('yr').textContent = new Date().getFullYear();
-
-// Marquee
-const words = ["Restore health","Promote wellness","Empower communities","Nature · Knowledge · Wellbeing","Natural healthcare","Nutrition","Community wellness"];
-const strip = words.map(w => `<span>${w}</span>`).join('');
-$('mq').innerHTML = strip + strip;
 
 // Models
 $('mgrid').innerHTML = MODELS.map((m,i) => `
